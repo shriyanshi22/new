@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asus vivobook\\source\\repos\\ConsoleApp\\ConsoleApp\\ConsoleApp.csproj": {}
+    "C:\\lab\\day 6\\ConsoleApp\\ConsoleApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asus vivobook\\source\\repos\\ConsoleApp\\ConsoleApp\\ConsoleApp.csproj": {
+    "C:\\lab\\day 6\\ConsoleApp\\ConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asus vivobook\\source\\repos\\ConsoleApp\\ConsoleApp\\ConsoleApp.csproj",
+        "projectUniqueName": "C:\\lab\\day 6\\ConsoleApp\\ConsoleApp.csproj",
         "projectName": "ConsoleApp",
-        "projectPath": "C:\\Users\\asus vivobook\\source\\repos\\ConsoleApp\\ConsoleApp\\ConsoleApp.csproj",
+        "projectPath": "C:\\lab\\day 6\\ConsoleApp\\ConsoleApp.csproj",
         "packagesPath": "C:\\Users\\asus vivobook\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asus vivobook\\source\\repos\\ConsoleApp\\ConsoleApp\\obj\\",
+        "outputPath": "C:\\lab\\day 6\\ConsoleApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
